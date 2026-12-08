@@ -8,6 +8,7 @@
  - 🔥  [Node.js CLI Best Practices](https://github.com/lirantal/nodejs-cli-apps-best-practices)
  - 💚  Member of the [NodeJS Security WG](https://github.com/nodejs/security-wg)
  - 🥑  Developer Advocate @[Snyk](https://snyk.io/)
+ - Adding a talk or webinar? See [AGENTS.md](AGENTS.md) for the entry format and README verification steps.
 
 
 # Table of Contents
